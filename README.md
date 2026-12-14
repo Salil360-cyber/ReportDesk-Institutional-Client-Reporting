@@ -6,6 +6,8 @@ A monthly client reporting process for **6 institutional clients**: value every 
 
 ![Sample client report (C01)](docs/images/sample_report_C01.png)
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## How it works
 
 ```mermaid
